@@ -26,8 +26,11 @@ Stop struggling with code! This template is designed for **VFX artists, animator
 ### Absolutely Required:
 1. ✅ **GitHub Account** - [Sign up free](https://github.com/join)
 2. ✅ **GitHub Desktop** - [Download free](https://desktop.github.com/)
-3. ✅ **VS Code** - [Download free](https://code.visualstudio.com/)
-4. ✅ **Claude Code** - [Get free trial](https://claude.com/claude-code) ⭐ RECOMMENDED!
+3. ✅ **An AI coding assistant** — pick one:
+   - ⭐ **Claude Desktop + Claude Code** (recommended) — [claude.ai/download](https://claude.ai/download) and [claude.com/claude-code](https://claude.com/claude-code)
+   - **GPT Codex** (OpenAI's coding CLI/agent)
+   - **Google Antigravity** (AI IDE)
+   - **Cursor** ([cursor.com](https://cursor.com))
 
 ### Optional (but helpful):
 - Your demo reel uploaded to YouTube (can be unlisted)
@@ -68,17 +71,19 @@ Stop struggling with code! This template is designed for **VFX artists, animator
 3. Sign in with your GitHub account
 4. Click "Clone a repository" → Select `yourusername.github.io` → Clone
 
-**Install VS Code:**
-1. Download from [code.visualstudio.com](https://code.visualstudio.com/)
-2. Install it
-3. You don't need to learn it - AI will edit the code!
+**Install your AI coding assistant** (pick one):
 
-**Install Claude Code:**
-1. Visit [claude.com/claude-code](https://claude.com/claude-code)
-2. Follow the installation wizard
-3. Sign up for a free trial or subscription
+*Recommended path — Claude Desktop + Claude Code:*
+1. Install [Claude Desktop](https://claude.ai/download) and sign in
+2. Install [Claude Code](https://claude.com/claude-code) — ships with your Claude Pro/Max subscription, no extra fee
+3. Open the cloned repo folder with `claude` in your terminal, or use the Claude Code VS Code extension
 
-> 🎨 **Why Claude Code?** This template was built entirely with Claude Code. It understands VFX portfolios perfectly!
+*Alternatives if you don't use Claude:*
+- **GPT Codex** — OpenAI's coding agent
+- **Google Antigravity** — AI-first IDE
+- **Cursor** — [cursor.com](https://cursor.com)
+
+> 🎨 **Why Claude?** This template was built and is maintained entirely with Claude Code, so the conventions in the codebase line up cleanly with how Claude reasons about it.
 
 ### Step 4: Turn On Your Website (30 seconds)
 1. Go to your repository on GitHub.com
@@ -100,15 +105,17 @@ It takes 1-3 minutes for the first deployment. After that, updates take 30-60 se
 
 ## 🤖 How to Use AI to Customize Everything
 
-**This is the magic part!** You talk to Claude Code (or another AI) in normal English, and it edits your website code for you.
+**This is the magic part!** You talk to Claude (or another AI assistant) in normal English, and it edits your website code for you. Examples below use Claude Code, but the same prompts work in Claude Desktop, Codex, Antigravity, or Cursor.
 
 ### Opening Your Project in Claude Code
 
-1. Open Claude Code application
-2. Click "Open Folder"
-3. Find where GitHub Desktop saved your repository
+1. Find where GitHub Desktop saved your repository
    - Usually: `Documents/GitHub/yourusername.github.io`
-4. Select the folder and open
+2. Open that folder in your AI tool:
+   - **Claude Code (terminal):** `cd` into the folder and run `claude`
+   - **Claude Code (VS Code extension):** open the folder in VS Code, then open the Claude Code panel
+   - **Claude Desktop:** drag the folder onto a chat, or use the Filesystem connector
+   - **Cursor / Antigravity / Codex:** open the folder in the app
 
 Now you can start chatting!
 
@@ -137,7 +144,7 @@ Update the About section with:
 ```
 Add my demo reel to the portfolio section:
 - YouTube video ID: [paste the ID from your YouTube URL]
-- Title: [2024 Demo Reel]
+- Title: [2026 Demo Reel]
 - Role: [Compositor / FX Artist / etc.]
 ```
 
@@ -243,9 +250,15 @@ Claude: Let me check the JavaScript... [debugs and fixes the issue]
 After Claude Code makes changes:
 
 ### Save & Preview Locally
-1. In VS Code, install "Live Server" extension
-2. Right-click `index.html` → "Open with Live Server"
-3. Your site opens in browser - see changes live!
+
+You don't strictly need a code editor — pick whichever matches your setup:
+
+- **Just open it in a browser:** double-click `index.html` (works for most things, but YouTube embeds and some features prefer a real local server)
+- **Run a one-line local server** in your repo folder:
+  - Mac/Linux: `python3 -m http.server 8000` then visit `http://localhost:8000`
+  - Windows: `py -m http.server 8000` then visit `http://localhost:8000`
+- **VS Code users:** install the "Live Server" extension, right-click `index.html` → "Open with Live Server"
+- **Just push and check the live site** — GitHub Pages updates in 30-60s
 
 ### Upload to Make It Live
 
@@ -374,12 +387,12 @@ Tell Claude to:
 | GitHub Account | **FREE** | Forever |
 | GitHub Pages Hosting | **FREE** | Forever |
 | GitHub Desktop | **FREE** | Forever |
-| VS Code | **FREE** | Forever |
-| Claude Code | **$20/month** | After free trial |
+| VS Code (optional) | **FREE** | Only needed if you use Claude Code's VS Code extension or Cursor |
+| Claude Pro (includes Claude Code) | **~$20/month** | Or use a free tier with limits |
 | Custom Domain (optional) | **$9-12/year** | Optional upgrade |
 
-**Total to get started: $0**
-**Total per month: $0 (or $20 with Claude Code subscription)**
+**Total to get started: $0** (free tiers are enough to launch)
+**Typical monthly: $0–$20** depending on which AI plan you pick
 
 Compare to:
 - Squarespace: $16-49/month
@@ -465,30 +478,30 @@ Want inspiration? Check out these VFX artists using this template:
 
 ---
 
-## 🤖 Alternative AI Tools (If You Can't Use Claude Code)
+## 🤖 AI Tool Options
 
-**Claude Code is recommended**, but these also work:
+Most artists using this template will fall into one of these buckets — pick whichever you already pay for or prefer.
 
-### Cursor ($20/month)
-- Built-in AI coding assistant
-- Download: [cursor.sh](https://cursor.sh)
-- Works great with this template
+### ⭐ Claude Desktop + Claude Code (recommended)
+- This template is built and maintained with Claude Code, so it's the smoothest path
+- Claude Desktop: chat-style edits, drag a folder in, good for non-coders
+- Claude Code: terminal CLI + VS Code extension, best for bigger changes
+- Both included in a Claude Pro/Max subscription
+- Get them: [claude.ai/download](https://claude.ai/download) and [claude.com/claude-code](https://claude.com/claude-code)
 
-### Windsurf (Free tier available)
-- AI-powered editor
-- Download: [codeium.com/windsurf](https://codeium.com/windsurf)
-- Good for simple changes
+### GPT Codex (OpenAI)
+- OpenAI's coding agent — strong general coder
+- Comes with ChatGPT subscriptions
+- Works well if you already live in the OpenAI ecosystem
 
-### GitHub Copilot ($10/month)
-- Works inside VS Code
-- Install from VS Code extensions
-- Helps write code as you type
+### Google Antigravity
+- Google's AI-first IDE — agentic editor with strong autonomy
+- Good if you prefer a Google/Gemini stack
 
-### ChatGPT ($20/month)
-- Copy/paste files to ChatGPT
-- Ask it to modify code
-- Copy/paste changes back
-- More manual but works!
+### Cursor
+- AI-powered fork of VS Code, very popular with developers
+- Download: [cursor.com](https://cursor.com)
+- Bring-your-own-key or paid subscription
 
 ---
 
