@@ -2,6 +2,8 @@
 
 **A professional portfolio website built FOR VFX artists BY AI**
 
+👉 **[See the live demo →](https://huikku.github.io/VFXwebsite)**
+
 Stop struggling with code! This template is designed for **VFX artists, animators, and creative professionals** who want a stunning portfolio website without learning to code. Just tell an AI what you want, and it updates your site!
 
 **🎯 Perfect for:** VFX Artists • 3D Artists • Animators • Motion Designers • Compositors • Lighting Artists
